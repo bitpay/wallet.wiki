@@ -22,3 +22,8 @@ Known issues:
  
   
 - dependance on *.insight.is and peerjs
+
+
+- Man on the middle + secret attack.
+- Does not work on Chrome iOS. No webRTC support in iOS devices for now.
+- Has not been tested with wallets with 100+ transactions.
