@@ -5,7 +5,7 @@ Copay Known issues
 Peer Trust
 ----------
 
-    Currently, no checks are done related the authenticity of the peer action like
+Currently, no checks are done related the authenticity of the peer actions like
     'seen, created, or rejected' at Transaction Proposal. So, it could be possible
     that a malicious peer, participant on certain wallet, forge an action from and
     other peer.
