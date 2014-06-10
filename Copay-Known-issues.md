@@ -18,19 +18,28 @@ No security protection against browser Extensions
 If an copay is running when a browser extension is enabled, the browser extension
 could have access to Copay internal data, and compromise the user's private key
 and more. For enhanced security: disable extensions (or use incognito mode) when
-using Copay.
+using Copay. The best way to use Copay on browsers will be the use it
+thru a Chrome or Firefox extension (both are already implemented, but not 
+part of the beta launch)
   
 
-
-Dependance on *.insight.is and peerJS servers
----------------------------------------------
-Multiple insight servers have been proposed to ease the centralization dependency:
+Dependance on servers
+----------------------
+Insight depents on *.insight.is and peerJs servers. Multiple insight servers have been 
+proposed to ease the centralization dependency:
 https://github.com/bitpay/copay/issues/411
+
+
+HTTPS warnings
+--------------
+The Online version at  at https://bitpay.github.io/copay/app/ shows 
+HTTPS warnings because *.insight.is servers do not support https yet, 
+and are been used by Copay.
 
 Man on the middle + secret attack
 ---------------------------------
 Copay wallet privacy could be compromised if an attack perform a Man-on-the-middle attack
-on the peerJS server and also intercepts the `shared secret` string.
+on the peerJS server that also intercepts the `shared secret` string.
 
 Does not work on Chrome iOS 
 ---------------------------
@@ -48,8 +57,8 @@ Unbroadcastable tx proposals
     the other one wont be able to be send. Related issue:
 https://github.com/bitpay/copay/issues/407
 
-Cannot re-create same transaction twice
----------------------------------------
+Cannot re-create same transaction proposal after been rejected
+--------------------------------------------------------------
 Due to the way transactions proposals are identified:
 https://github.com/bitpay/copay/issues/382
 
