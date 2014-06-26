@@ -71,6 +71,11 @@ were created after the backup, or new transaction proposal were created,
 the could only be restored is one peer participating the wallet have them.
 
 
+Address bookmarks entries could be changed and forged
+-----------------------------------------------------
+Address bookmarks entries could be changed and forged by the participating peers
+on the wallet. Records on the address book are not signed nor verified.
+Related issue: https://github.com/bitpay/copay/issues/722
 
 Solved on 0.2.1
 ===============
