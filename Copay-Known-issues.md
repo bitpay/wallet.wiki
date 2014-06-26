@@ -69,3 +69,10 @@ Wallet storage is limited to 5MB
 to this limitation:
 https://github.com/bitpay/copay/issues/354
 
+Wallet backups
+--------------
+Wallet funds can be restored using an old backup, since new addresses are
+scanned in the blockchain for transactions. However, if address bookmarks
+were created after the backup, or new transaction proposal were created, 
+the could only be restored is one peer participating the wallet have them.
+
