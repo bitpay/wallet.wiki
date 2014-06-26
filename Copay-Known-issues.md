@@ -30,12 +30,6 @@ proposed to ease the centralization dependency:
 https://github.com/bitpay/copay/issues/411
 
 
-HTTPS warnings
---------------
-The Online version at  at https://bitpay.github.io/copay/app/ shows 
-HTTPS warnings because *.insight.is servers do not support https yet, 
-and are been used by Copay.
-
 Man on the middle + secret attack
 ---------------------------------
 Copay wallet privacy could be compromised if an attack perform a Man-on-the-middle attack
@@ -75,4 +69,16 @@ Wallet funds can be restored using an old backup, since new addresses are
 scanned in the blockchain for transactions. However, if address bookmarks
 were created after the backup, or new transaction proposal were created, 
 the could only be restored is one peer participating the wallet have them.
+
+
+
+Solved on 0.2.1
+===============
+
+
+HTTPS warnings
+--------------
+The Online version at  at https://bitpay.github.io/copay/app/ shows 
+HTTPS warnings because *.insight.is servers do not support https yet, 
+and are been used by Copay.
 
