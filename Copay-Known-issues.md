@@ -30,6 +30,17 @@ proposed to ease the centralization dependency:
 https://github.com/bitpay/copay/issues/411
 
 
+PeerJS Denial of Service Attack
+----------------------
+An attacker can denial a copay wallet to access a peer js server, only by knowing 
+your peerjs id and having network access to that server. Therefore, the wallet has 
+no longer access to their copayers through that server (connection broker). The 
+attack consist in persistently try to register into the peer server with a 
+particular peer id, that connection will be refused from the server until the 
+victim logs out, connection closes due inactivity (by the server) or the process
+ gets restarted. The copayers can always change to other peerjs server or run their own in a private network, solutions to the problem of a centralised broker are being discussed.
+
+
 Man on the middle + secret attack
 ---------------------------------
 Copay wallet privacy could be compromised if an attack perform a Man-on-the-middle attack
