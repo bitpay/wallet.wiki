@@ -15,7 +15,7 @@ Currently, no checks are done related the authenticity of the peer actions like
 
 No security protection against browser Extensions
 -------------------------------------------------
-If an copay is running when a browser extension is enabled, the browser extension
+When running copay as a web page, and a browser extension is enabled, the browser extension
 could have access to Copay internal data, and compromise the user's private key
 and more. For enhanced security: disable extensions (or use incognito mode) when
 using Copay. The best way to use Copay on browsers will be the use it
@@ -39,12 +39,6 @@ attack consist in persistently try to register into the peer server with a
 particular peer id, that connection will be refused from the server until the 
 victim logs out, connection closes due inactivity (by the server) or the process
  gets restarted. The copayers can always change to other peerjs server or run their own in a private network, solutions to the problem of a centralised broker are being discussed.
-
-
-Man on the middle + secret attack
----------------------------------
-Copay wallet privacy could be compromised if an attack perform a Man-on-the-middle attack
-on the peerJS server that also intercepts the `shared secret` string.
 
 Does not work on Chrome iOS 
 ---------------------------
@@ -74,13 +68,16 @@ Wallet storage is limited to 5MB
 to this limitation:
 https://github.com/bitpay/copay/issues/354
 
-Wallet backups
---------------
-Wallet funds can be restored using an old backup, since new addresses are
-scanned in the blockchain for transactions. However, if address bookmarks
-were created after the backup, or new transaction proposal were created, 
-the could only be restored is one peer participating the wallet have them.
 
+
+
+Solved on 0.3.0
+================
+
+Man on the middle + secret attack
+----------------------------------
+
+Copay wallet privacy could be compromised if an attack perform a Man-on-the-middle attack on the peerJS server that also intercepts the shared secret string.
 
 Address bookmarks entries could be changed and forged
 -----------------------------------------------------
