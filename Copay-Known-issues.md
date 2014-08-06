@@ -1,18 +1,6 @@
 Copay Known issues
 ==================
 
-
-Peer Trust
-----------
-
-Currently, no checks are done related the authenticity of the peer actions like
-    'seen, created, or rejected' at Transaction Proposal. So, it could be possible
-    that a malicious peer, participant on certain wallet, forge an action from and
-    other peer.
-    Related issue:
-    https://github.com/bitpay/copay/issues/135
- 
-
 No security protection against browser Extensions
 -------------------------------------------------
 When running copay as a web page, and a browser extension is enabled, the browser extension
@@ -48,13 +36,7 @@ Wallet with a lot of Transactions
 ---------------------------------
 Has not been tested with wallets with 100+ transactions.
 
-Unbroadcastable tx proposals
-----------------------------
-   When 2 tx proposals are created at similar time, with different peers, 
-    it could be that both are created to spend the same unspent outputs. 
-    Therefore, once one is approved and broadcasted to the bitcoin network
-    the other one wont be able to be send. Related issue:
-https://github.com/bitpay/copay/issues/407
+
 
 Cannot re-create same transaction proposal after been rejected
 --------------------------------------------------------------
@@ -69,6 +51,32 @@ to this limitation:
 https://github.com/bitpay/copay/issues/354
 
 
+Rejected TX could be approved is quorum is later meet
+-----------------------------------------------------
+"Rejected" status is currently handled at an application level only 
+https://github.com/bitpay/copay/issues/1056
+
+
+Solved on 0.4.4 @ https://github.com/bitpay/copay/commit/569417e4a1422f13f20a8c15ba643c598b93b42d)
+===========
+
+Peer Trust
+----------
+
+Currently, no checks are done related the authenticity of the peer actions like
+    'seen, created, or rejected' at Transaction Proposal. So, it could be possible
+    that a malicious peer, participant on certain wallet, forge an action from and
+    other peer.
+    Related issue:
+    https://github.com/bitpay/copay/issues/135
+
+Unbroadcastable tx proposals
+----------------------------
+   When 2 tx proposals are created at similar time, with different peers, 
+    it could be that both are created to spend the same unspent outputs. 
+    Therefore, once one is approved and broadcasted to the bitcoin network
+    the other one wont be able to be send. Related issue:
+https://github.com/bitpay/copay/issues/407
 
 
 Solved on 0.3.0
@@ -94,4 +102,3 @@ HTTPS warnings
 The Online version at  at https://bitpay.github.io/copay/app/ shows 
 HTTPS warnings because *.insight.is servers do not support https yet, 
 and are been used by Copay.
-
