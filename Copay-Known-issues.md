@@ -11,31 +11,14 @@ thru a Chrome or Firefox extension (both are already implemented, but not
 part of the beta launch)
   
 
-Dependance on servers
+Dependence on servers
 ----------------------
-Insight depents on *.insight.is and peerJs servers. Multiple insight servers have been 
-proposed to ease the centralization dependency:
-https://github.com/bitpay/copay/issues/411
+Insight depends Insight API servers for blockchain information and networking.
 
-
-PeerJS Denial of Service Attack
-----------------------
-An attacker can denial a copay wallet to access a peer js server, only by knowing 
-your peerjs id and having network access to that server. Therefore, the wallet has 
-no longer access to their copayers through that server (connection broker). The 
-attack consist in persistently try to register into the peer server with a 
-particular peer id, that connection will be refused from the server until the 
-victim logs out, connection closes due inactivity (by the server) or the process
- gets restarted. The copayers can always change to other peerjs server or run their own in a private network, solutions to the problem of a centralised broker are being discussed.
-
-Does not work on Chrome iOS 
----------------------------
-No webRTC support in iOS devices for now.
 
 Wallet with a lot of Transactions
 ---------------------------------
 Has not been tested with wallets with 100+ transactions.
-
 
 
 Cannot re-create same transaction proposal after been rejected
@@ -56,6 +39,23 @@ Rejected TX could be approved is quorum is later meet
 "Rejected" status is currently handled at an application level only 
 https://github.com/bitpay/copay/issues/1056
 
+
+Solved on 0.5.0
+===========
+
+PeerJS Denial of Service Attack
+----------------------
+An attacker can denial a copay wallet to access a peer js server, only by knowing 
+your peerjs id and having network access to that server. Therefore, the wallet has 
+no longer access to their copayers through that server (connection broker). The 
+attack consist in persistently try to register into the peer server with a 
+particular peer id, that connection will be refused from the server until the 
+victim logs out, connection closes due inactivity (by the server) or the process
+ gets restarted. The copayers can always change to other peerjs server or run their own in a private network, solutions to the problem of a centralised broker are being discussed.
+
+Does not work on Chrome iOS 
+---------------------------
+No webRTC support in iOS devices for now.
 
 Solved on 0.4.4 @ https://github.com/bitpay/copay/commit/569417e4a1422f13f20a8c15ba643c598b93b42d)
 ===========
