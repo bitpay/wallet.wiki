@@ -3,9 +3,11 @@ In case "Signature Rejected by the Server" or "Cannot verify Server Response" wh
 a transaction, please [fill an issue](https://github.com/bitpay/copay/issues) so we can help you with the problem.
 
 Let us know the following:
+ * What platform (device) are you using?
+ * What Copay version are you using?
  * What type of wallet is? (1-1 or multisig)
- * When the wallet was created?
+ * When (approximately) the wallet was created?
  * Do you have mnemonic backups or file export?
- * Did you imported the wallet on your current device or you created the wallet on the device you are currently using?
+ * Did you imported the wallet on your current device (or you created the wallet somewhere else and then you import it)?
 
-Please note that, with your backups, you can access your bitcoins using our (Copay Recovery Tool)[https://bitpay.github.io/copay-recovery/]. 
+Please note that, with your backups, **you can access your bitcoins** using our (Copay Recovery Tool)[https://bitpay.github.io/copay-recovery/]. To do so, enter your backup in the tool and you will be able to transfer ALL your funds to other address.
