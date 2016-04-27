@@ -3,7 +3,7 @@ In case "Signature Rejected by the Server" or "Cannot verify Server Response" wh
 a transaction, please [fill an issue](https://github.com/bitpay/copay/issues) so we can help you with the problem.
 
 Let us know the following:
- * What platform (device) are you using?
+ * What platform (device) are you using? If mobile device, please tell us the brand and model of your phone.
  * What Copay version are you using?
  * What type of wallet is? (1-1 or multisig)
  * When (approximately) the wallet was created?
