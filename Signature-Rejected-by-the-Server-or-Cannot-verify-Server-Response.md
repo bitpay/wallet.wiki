@@ -9,5 +9,6 @@ Let us know the following:
  * When (approximately) the wallet was created?
  * Do you have mnemonic backups or file export?
  * Did you imported the wallet on your current device (or you created the wallet somewhere else and then you import it)?
+ * Do you have a password set for your wallet?
 
 Please note that, with your backups, **you can access your bitcoins** using our (Copay Recovery Tool)[https://bitpay.github.io/copay-recovery/]. To do so, enter your backup in the tool and you will be able to transfer ALL your funds to other address.
