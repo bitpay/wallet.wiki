@@ -6,4 +6,4 @@
 
 ### Do I still own old addresses?
 
-**Yes**. Although not recommended, you can reuse old addresses to manage funds in your Copay wallet. At any time you can get a list of previous addresses in your wallet in the advanced preferences tab.
+**Yes**. Funds sent to old addresses will still reflect in your Copay balance. Although not recommended, you can reuse old addresses to manage funds in your Copay wallet. At any time you can get a list of previous addresses in your wallet in the advanced preferences tab.
