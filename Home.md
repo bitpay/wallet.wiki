@@ -2,7 +2,7 @@ Welcome to the copay wiki!
 
 # COPAY Frequently Asked Questions
 
-[[COPAY FAQ]]
+[COPAY FAQ](https://github.com/bitpay/copay/wiki/COPAY---FAQ)
 
 # Common errors
 
