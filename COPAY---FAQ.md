@@ -15,3 +15,7 @@ Because it locks the inputs which usually do not exactly match the output amount
 ### I forgot my wallet spending password. Is there a method to reset it?
 
 There is no way to reset the spending password. However, as the spending password is only stored in the client you could delete your encrypted wallet and import it with the 12 words backup.
+
+### I get scammed. Can a transaction be reversed?
+
+No, a bitcoin transaction which has already been broadcast to the network cannot be reversed. There is nothing that Copay could do in this case.
