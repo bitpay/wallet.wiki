@@ -6,9 +6,9 @@ You need your wallet backup. You should go to :
 Add Wallet > Import Wallet > Wallet Recovery Phrase and write down your 12 words backup.
 Or Add Wallet > Import Wallet > File/Text Backup and upload the backup in case you have file/text backup. 
 
-### It shows "_Amount below minimum allowed_" error.
+### Why do get "_Amount below minimum allowed_" error?
 
-The minimum allowed amount for transactions outputs (including change) is 50 bits or 0.00005 BTC.
+The minimum amount Copay allows for a transaction is 50 bits or 0.00005 BTC. This limit ensures your transactions always get relayed by nodes in the network.
 
 ### Why my address keeps changing?
 
