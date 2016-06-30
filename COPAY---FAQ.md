@@ -30,10 +30,6 @@ There is no way to reset the spending password. However, as the spending passwor
 
 No, a bitcoin transaction which has already been broadcast to the network cannot be reversed. There is nothing that Copay could do in this case.
 
-### I have been using my wallet for a long time. There is necessary to create a new wallet and "start over fresh" from time to time with Copay?
-
-It is not necessary. Handling wallets with many transactions is one of the key objective of Copay.
-
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
-It is possible to recover funds from a Copay Wallet without using Copay or the Wallet Service, check the [Copay Recovery Tool](https://bitpay.github.io/copay-recovery) - [GitHub](https://github.com/bitpay/copay-recovery). The only you need is File/Text Backup or Wallet Recovery Phrase (12 words).
+It is possible to recover funds from a Copay Wallet without using Copay or the Wallet Service, check the [Copay Recovery Tool](https://bitpay.github.io/copay-recovery) - [GitHub](https://github.com/bitpay/copay-recovery). All you need is File/Text Backup or Wallet Recovery Phrase (12 words).
