@@ -33,3 +33,8 @@ No, a bitcoin transaction which has already been broadcast to the network cannot
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
 It is possible to recover funds from a Copay Wallet without using Copay or the Wallet Service, check the [Copay Recovery Tool](https://bitpay.github.io/copay-recovery) - [GitHub](https://github.com/bitpay/copay-recovery). All you need is File/Text Backup or Wallet Recovery Phrase (12 words).
+
+### How to install Copay wallet in linux?
+
+Download Copay linux version and extract the contents of the zip file to a new folder.
+Open terminal->Go to your newly created folder->run ./Copay
