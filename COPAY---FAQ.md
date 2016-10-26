@@ -38,3 +38,7 @@ It is possible to recover funds from a Copay Wallet without using Copay or the W
 
 Download Copay linux version and extract the contents of the zip file to a new folder.
 Open terminal->Go to your newly created folder->run ./Copay
+
+### Transaction History: "clear cache"?
+
+The transaction history and every new incoming transaction are cached in the app. This feature clean this up and synchronizes again from the server.
