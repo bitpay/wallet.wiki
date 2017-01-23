@@ -1,6 +1,5 @@
-Welcome to the copay wiki!
 
-# COPAY Frequently Asked Questions
+# Frequently Asked Questions
 
 [COPAY FAQ](https://github.com/bitpay/copay/wiki/COPAY---FAQ)
 
