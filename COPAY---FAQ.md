@@ -22,6 +22,10 @@ The minimum amount Copay allows for a transaction is 50 bits or 0.00005 BTC. Thi
 
 Because it locks the inputs which usually do not exactly match the output amounts. For example, if the input is worth 50 BTC but you only want to send 25 BTC, Bitcoin will create two outputs worth 25 BTC one to the destination, and one back to you ( change ). Then 50 BTC gets locked until the transaction is broadcasted.
 
+### Copay requires high fees for low amounts transactions?
+
+There is not an issue there. The parameter used for the fee calculation is the TX size, not the output amount. So, this could happen when you have many small inputs in your wallet, so you need to use all (or most) of them to build the transaction and your fee will be increase significantly.
+
 ### I forgot my wallet spending password. Is there a method to reset it?
 
 There is no way to reset the spending password. However, as the spending password is only stored in the client you could delete your encrypted wallet and import it with the 12 words backup.
