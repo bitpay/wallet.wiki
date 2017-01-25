@@ -26,6 +26,11 @@ Because it locks the inputs which usually do not exactly match the output amount
 
 There is not an issue there. The parameter used for the fee calculation is the TX size, not the output amount. So, this could happen when you have many small inputs in your wallet, so you need to use all (or most) of them to build the transaction and your fee will be increase significantly.
 
+### I always get "Insufficient funds for fee" when trying to send?
+
+This happens when you have insufficient funds to pay the fee amount of the transaction you are trying to send.
+It could be possible that you have a ton of very small inputs that are no economical worthy to send. You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
+
 ### I forgot my wallet spending password. Is there a method to reset it?
 
 There is no way to reset the spending password. However, as the spending password is only stored in the client you could delete your encrypted wallet and import it with the 12 words backup.
