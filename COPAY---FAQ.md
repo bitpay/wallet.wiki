@@ -29,7 +29,7 @@ There is not an issue there. The parameter used for the fee calculation is the T
 ### I always get "Insufficient funds for fee" when trying to send?
 
 This happens when you have insufficient funds to pay the fee amount of the transaction you are trying to send.
-It could be possible that you have a ton of very small inputs that are no economical worthy to send. You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
+It could be possible that you have a ton of very small inputs that are no economical worthy to send (check: https://github.com/bitpay/copay/wiki/COPAY---FAQ#copay-requires-high-fees-for-low-amounts-transactions). You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
 
 ### I forgot my wallet spending password. Is there a method to reset it?
 
