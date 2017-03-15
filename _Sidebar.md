@@ -1,4 +1,3 @@
-# Menu
 * [Home][home]
 * [Frequently Asked Questions][faq]
 
