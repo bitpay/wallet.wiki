@@ -4,11 +4,10 @@ Copay is a true bitcoin wallet, not an account service. Secure your personal fun
 
 For a list of frequently asked questions please visit the [Copay FAQ](https://github.com/bitpay/copay/wiki/COPAY---FAQ).
 
-# Table of Contents
-- [What is Copay?](#what-is-copay)                                                                                      
-- [Backups and Recovery](#backups-and-recovery)                                                                         
-- [Export Format](#export-format)                                                                                       
-- [Bitcore Wallet Service](#bitcore-wallet-service)
+1. [What is Copay?](#what-is-copay)                                                                                      
+2. [Backups and Recovery](#backups-and-recovery)                                                                         
+3. [Export Format](#export-format)                                                                                       
+4. [Bitcore Wallet Service](#bitcore-wallet-service)
 
 ## What is Copay?
 
