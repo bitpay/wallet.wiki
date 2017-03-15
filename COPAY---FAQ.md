@@ -1,4 +1,21 @@
-# COPAY Frequently Asked Questions
+## FAQ
+
+- [How do I get access to my wallet in case of loss?](#how-do-i-get-access-to-my-wallet-in-case-of-loss)                
+- [Why do I get "_Amount below minimum allowed_" error?](#why-do-i-get-_amount-below-minimum-allowed_-error)            
+- [Why my address keeps changing?](#why-my-address-keeps-changing)                                                      
+- [Do I still own old addresses?](#do-i-still-own-old-addresses)                                                        
+- [Why creating a transaction proposal lock my balance and is significantly higher than the proposal amount?](#why-creating-a-transaction-proposal-lock-my-balance-and-is-significantly-higher-than-the-proposal-amount)
+- [Copay requires high fees for low amounts transactions?](#copay-requires-high-fees-for-low-amounts-transactions)      
+- [I always get "Insufficient funds for fee" when trying to send?](#i-always-get-insufficient-funds-for-fee-when-trying-to-send)
+- [I forgot my wallet spending password. Is there a method to reset it?](#i-forgot-my-wallet-spending-password-is-there-a-method-to-reset-it)
+- [Can a transaction be reversed?](#can-a-transaction-be-reversed)                                                      
+- [If copay.io disappears. Is there a procedure to recover my funds?](#if-copayio-disappears-is-there-a-procedure-to-recover-my-funds)
+- [How to install Copay wallet in linux?](#how-to-install-copay-wallet-in-linux)                                        
+- [Transaction History: "clear cache"?](#transaction-history-clear-cache)
+
+
+***
+
 
 ### How do I get access to my wallet in case of loss? 
 
