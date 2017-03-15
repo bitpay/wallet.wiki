@@ -1,5 +1,5 @@
+<img src="https://raw.githubusercontent.com/bitpay/copay/master/resources/copay/android/icon/drawable-xxxhdpi-icon.png" alt="Copay" width="79">
 
-# Frequently Asked Questions
+Copay is a true bitcoin wallet, not an account service. Secure your personal funds with multiple signatures, or just one.
 
-[COPAY FAQ](https://github.com/bitpay/copay/wiki/COPAY---FAQ)
-
+For a list of frequently asked questions please visit the [Copay FAQ](https://github.com/bitpay/copay/wiki/COPAY---FAQ).
