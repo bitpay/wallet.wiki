@@ -61,7 +61,7 @@ It is possible to recover funds from a Copay Wallet without using Copay or the W
 ### How to install Copay wallet in linux?
 
 Download Copay linux version and extract the contents of the zip file to a new folder.
-Open terminal->Go to your newly created folder->run ./Copay
+Open terminal->Go to your newly created folder-> and run this command: `./Copay`
 
 ### Transaction History: "clear cache"?
 
