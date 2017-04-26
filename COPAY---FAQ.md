@@ -1,4 +1,3 @@
-- [How do I get access to my wallet in case of loss?](#how-do-i-get-access-to-my-wallet-in-case-of-loss)                
 - [Why do I get "_Amount below minimum allowed_" error?](#why-do-i-get-_amount-below-minimum-allowed_-error)            
 - [Why my address keeps changing?](#why-my-address-keeps-changing)                                                      
 - [Do I still own old addresses?](#do-i-still-own-old-addresses)                                                        
@@ -14,12 +13,6 @@
 
 ***
 
-
-### How do I get access to my wallet in case of loss? 
-
-You need your wallet backup. You should go to : 
-Add Wallet > Import Wallet > Wallet Recovery Phrase and write down your 12 words backup.
-Or Add Wallet > Import Wallet > File/Text Backup and upload the backup in case you have file/text backup. 
 
 ### Why do I get "_Amount below minimum allowed_" error?
 
