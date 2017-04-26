@@ -2,7 +2,7 @@
 
 Copay is a true bitcoin wallet, not an account service. Secure your personal funds with multiple signatures, or just one.
 
-For a list of frequently asked questions please visit the [Copay FAQ](http://help.bitpay.com/).
+For a list of frequently asked questions please visit the [Copay/BitPay FAQ](http://help.bitpay.com/bitpay-secure-bitcoin-wallet).
 
 1. [What is Copay?](#what-is-copay)                                                                                      
 2. [Backups and Recovery](#backups-and-recovery)                                                                         
