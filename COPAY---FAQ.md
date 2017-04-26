@@ -1,4 +1,3 @@
-- [Why do I get "_Amount below minimum allowed_" error?](#why-do-i-get-_amount-below-minimum-allowed_-error)            
 - [Why my address keeps changing?](#why-my-address-keeps-changing)                                                      
 - [Do I still own old addresses?](#do-i-still-own-old-addresses)                                                        
 - [Why creating a transaction proposal lock my balance and is significantly higher than the proposal amount?](#why-creating-a-transaction-proposal-lock-my-balance-and-is-significantly-higher-than-the-proposal-amount)
@@ -12,11 +11,6 @@
 
 
 ***
-
-
-### Why do I get "_Amount below minimum allowed_" error?
-
-The minimum amount Copay allows for a transaction is 50 bits or 0.00005 BTC. This limit ensures your transactions always get relayed by nodes in the network.
 
 ### Why my address keeps changing?
 
