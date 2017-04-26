@@ -28,22 +28,9 @@ There is not an issue there. The parameter used for the fee calculation is the T
 This happens when you have insufficient funds to pay the fee amount of the transaction you are trying to send.
 It could be possible that you have a ton of very small inputs that are no economical worthy to send (check: https://github.com/bitpay/copay/wiki/COPAY---FAQ#copay-requires-high-fees-for-low-amounts-transactions). You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
 
-### I forgot my wallet spending password. Is there a method to reset it?
-
-There is no way to reset the spending password. However, as the spending password is only stored in the client you could delete your encrypted wallet and import it with the 12 words backup.
-
-### Can a transaction be reversed?
-
-No, a bitcoin transaction which has already been broadcast to the network cannot be reversed. There is nothing that Copay could do in this case.
-
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
 It is possible to recover funds from a Copay Wallet without using Copay or the Wallet Service, check the [Copay Recovery Tool](https://bitpay.github.io/copay-recovery) - [GitHub](https://github.com/bitpay/copay-recovery). All you need is File/Text Backup or Wallet Recovery Phrase (12 words).
-
-### How to install Copay wallet in linux?
-
-Download Copay linux version and extract the contents of the zip file to a new folder.
-Open terminal->Go to your newly created folder-> and run this command: `./Copay`
 
 ### Transaction History: "clear cache"?
 
