@@ -39,15 +39,9 @@ You have two ways to obtain you private key:
 1. Visit this web https://bip32jp.github.io/english/ and paste your BIP39 passphrase ( Copay 12 words backup ). Then, you could get your xPrivKey on the BIP32 Extended Key input. 
 
 2. Go to Settings -> Wallets -> Choose your wallet -> More Options -> Export Wallet -> File/Text -> Set up a password -> Download
-
   Then, go to https://bitwiseshiftleft.github.io/sjcl/demo/.  
-
 Open your file and copy the whole text.
-
- Paste the text in Ciphertext text area.  
-
+Paste the text in Ciphertext text area.  
 Enter your password on the Password input. (that password is the one that you enter in Copay) 
-
 Then click in decrypt.
-
   In the Plaintext text area you could find the xPrivKey.
