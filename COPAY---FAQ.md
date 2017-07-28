@@ -37,8 +37,13 @@ The transaction history and every new incoming transaction are cached in the app
 Go to Settings -> Wallets -> Choose your wallet -> More Options -> Export Wallet -> File/Text -> Set up a password -> Download
 
   Then, go to https://bitwiseshiftleft.github.io/sjcl/demo/.  
+
 Open your file and copy the whole text.
+
  Paste the text in Ciphertext text area.  
+
 Enter your password on the Password input. (that password is the one that you enter in Copay) 
+
 Then click in decrypt.
+
   In the Plaintext text area you could find the xPrivKey.
