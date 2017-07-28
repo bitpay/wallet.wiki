@@ -36,7 +36,7 @@ The transaction history and every new incoming transaction are cached in the app
 
 You have two ways to obtain you private key:
 
-1. Visit this web https://bip32jp.github.io/english/ and paste your BIP39 passphrase ( Copay 12 words backup ). Then, you could get your xPrivKey on the BIP32 Extended Key input. 
+1. Visit https://bip32jp.github.io/english/ and paste your BIP39 passphrase ( Copay 12 words backup ). Then, you could get your xPrivKey on the BIP32 Extended Key input. 
 
 2. Go to Settings -> Wallets -> Choose your wallet -> More Options -> Export Wallet -> File/Text -> Set up a password -> Download
   Then, go to https://bitwiseshiftleft.github.io/sjcl/demo/.  
