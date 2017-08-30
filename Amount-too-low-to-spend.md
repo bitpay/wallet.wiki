@@ -1,0 +1,2 @@
+This warning in **incoming transactions** is shown when the received amount is too low compared to the current Bitcoin network fees. When trying to redeem this amount in the future, it could happen that
+the fee required by the Bitcoin network to include it into a transaction will be higher than the amount itself, making it economically inviable to use it.
