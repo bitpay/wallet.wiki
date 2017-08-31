@@ -7,6 +7,7 @@
 - [If copay.io disappears. Is there a procedure to recover my funds?](#if-copayio-disappears-is-there-a-procedure-to-recover-my-funds)
 - [How to install Copay wallet in linux?](#how-to-install-copay-wallet-in-linux)                                        
 - [Transaction History: "clear cache"?](#transaction-history-clear-cache)
+- [Amount too low to spend](#amount-too-low-to-spend)
 
 
 ***
@@ -23,6 +24,12 @@ There is not an issue there. The parameter used for the fee calculation is the T
 
 This happens when you have insufficient funds to pay the fee amount of the transaction you are trying to send.
 It could be possible that you have a ton of very small inputs that are no economical worthy to send (check: https://github.com/bitpay/copay/wiki/COPAY---FAQ#copay-requires-high-fees-for-low-amounts-transactions). You can get an idea of your "usable" balance by trying to send all (using the send all feature) funds to other wallet.  
+
+### I forgot my wallet spending password. Is there a method to reset it?
+
+Since your spending password is not managed by BitPay but created and stored client-side, there is no way to reset it.
+
+However, if you have backed up your wallet, you can delete it and then restore it (import process) from your backup to get access to your wallet without the spending password.
 
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
