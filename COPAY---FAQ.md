@@ -9,6 +9,7 @@
 - [Transaction History: "clear cache"?](#transaction-history-clear-cache)
 - [Amount too low to spend](#amount-too-low-to-spend)
 - [What the spending password does?](#what-the-spending-password-does)
+- [Sending BCH shows error "Please enter a valid address"](#sending-bch-shows-error-please-enter-a-valid-address)
 
 ***
 
@@ -65,3 +66,9 @@ This options protect your sensitive information requiring the password for each 
 * Sign transactions
 * Export the wallet
 * Access to the backup phrase
+
+### Sending BCH shows error "Please enter a valid address"
+
+Both Copay as the Recovery tool accepts BCH addresses starting with C or H, which is a new convention to prevent errors (https://support.bitpay.com/hc/en-us/articles/115004671663-BitPay-s-Adopted-Conventions-for-Bitcoin-Cash-Addresses-URIs-and-Payment-Requests)
+
+If you need to send to "old" addresses, and you are SURE those are BCH addresses, you can "translate" them using the BCH Translator tool: https://bitpay.github.io/address-translator/
