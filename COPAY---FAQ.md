@@ -10,7 +10,7 @@
 - [Amount too low to spend](#amount-too-low-to-spend)
 - [What the spending password does?](#what-the-spending-password-does)
 - [Sending BCH shows error "Please enter a valid address"](#sending-bch-shows-error-please-enter-a-valid-address)
-- [Different balance on same wallet seed](#different-balance-on-same-wallet-seed)
+- [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
 
 ***
@@ -75,7 +75,7 @@ Both Copay as the Recovery tool accepts BCH addresses starting with C or H, whic
 
 If you need to send to "old" addresses, and you are SURE those are BCH addresses, you can "translate" them using the BCH Translator tool: https://bitpay.github.io/address-translator/
 
-### Different balance on same wallet seed
+### Different balance (2 wallet clients) on same wallet seed
 
 Situation: Using Copay and an external wallet software (i.e, Electrum)
 
