@@ -11,7 +11,7 @@
 - [What the spending password does?](#what-the-spending-password-does)
 - [Sending BCH shows error "Please enter a valid address"](#sending-bch-shows-error-please-enter-a-valid-address)
 - [Different balance on same wallet seed](#different-balance-on-same-wallet-seed)
-- [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
+- [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
 
 ***
 
