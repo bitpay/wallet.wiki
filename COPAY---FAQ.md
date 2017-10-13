@@ -15,6 +15,12 @@
 
 ***
 
+### Why my address keeps changing?
+
+To protect your privacy, the BitPay wallet generates new addresses automatically once you use a bitcoin address once. 
+
+All bitcoin transactions are public, traceable, and permanently stored in the Bitcoin network. For these reasons, bitcoin addresses should only be used once and users must be careful not to disclose their addresses. When addresses are re-used, they allow others to much more easily and reliably determine that the address being reused is yours. 
+
 ### Why creating a transaction proposal lock my balance and is significantly higher than the proposal amount?
 
 Because it locks the inputs which usually do not exactly match the output amounts. For example, if the input is worth 50 BTC but you only want to send 25 BTC, Bitcoin will create two outputs worth 25 BTC one to the destination, and one back to you ( change ). Then 50 BTC gets locked until the transaction is broadcasted.
