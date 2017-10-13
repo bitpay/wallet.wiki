@@ -34,6 +34,10 @@ Since your spending password is not managed by BitPay but created and stored cli
 
 However, if you have backed up your wallet, you can delete it and then restore it (import process) from your backup to get access to your wallet without the spending password.
 
+### Can a transaction be reversed?
+
+No, a bitcoin transaction which has already been broadcast to the network cannot be reversed. This is an important feature of the bitcoin protocol which prevents payment fraud.
+
 ### If copay.io disappears. Is there a procedure to recover my funds?
 
 It is possible to recover funds from a Copay Wallet without using Copay or the Wallet Service, check the [Copay Recovery Tool](https://bitpay.github.io/copay-recovery) - [GitHub](https://github.com/bitpay/copay-recovery). All you need is File/Text Backup or Wallet Recovery Phrase (12 words).
