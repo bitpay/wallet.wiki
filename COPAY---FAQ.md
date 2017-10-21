@@ -12,7 +12,7 @@
 - [Sending BCH shows error "Please enter a valid address"](#sending-bch-shows-error-please-enter-a-valid-address)
 - [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
-- [Transaction not arrived into my wallet](#transaction-not-arrived-into-my-wallet)
+- [Transaction not confirmed](#transaction-not-confirmed)
 
 ***
 
