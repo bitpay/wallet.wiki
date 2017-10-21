@@ -12,6 +12,7 @@
 - [Sending BCH shows error "Please enter a valid address"](#sending-bch-shows-error-please-enter-a-valid-address)
 - [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
+- [Transaction not arrived into my wallet](#transaction-not-arrived-into-my-wallet)
 
 ***
 
@@ -104,3 +105,9 @@ For Copay/BitPay wallets:
     * Accept the terms and begin the scan wallet process. Depending of the wallet, this process could take several minutes.
 * Once the scan is complete you will see your BCH available balance with the option to send these funds to another BCH wallet.
 The recovery tool may work for other wallets using BIP39 format only but was not designed for use with external software.
+
+### Transaction not confirmed
+
+The average time depends on **how much fee** you are paying for your transaction, and also how much the network are "claiming" as normal depending on their status. This is a detailed example of transaction size made by a contributor: https://github.com/bitpay/copay/issues/5164#issuecomment-265569494.
+
+If your transaction have less than the recommended, your transaction could take several hours even days to be confirmed, and also in the worst case will be dropped from the mempool in which case your funds will be returned automatically to your wallet.
