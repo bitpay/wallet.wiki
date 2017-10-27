@@ -110,4 +110,6 @@ The recovery tool may work for other wallets using BIP39 format only but was not
 
 The average time depends on **how much fee** you are paying for your transaction, and also how much the network are "claiming" as normal depending on their status. This is a detailed example of transaction size made by a contributor: https://github.com/bitpay/copay/issues/5164#issuecomment-265569494.
 
-If your transaction have less than the recommended, your transaction could take several hours even days to be confirmed, and also in the worst case will be dropped from the mempool in which case your funds will be returned automatically to your wallet.
+If your transaction have less than the recommended, your transaction could take several hours even days to be confirmed, and also in the "worst" case will be dropped from the mempool in which case your funds will be returned automatically to your wallet.
+
+Note: for incoming transactions you must contact to the sender to check the above points.
