@@ -13,6 +13,7 @@
 - [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
 - [Transaction not confirmed](#transaction-not-confirmed)
+- [Amazon Gift Card](#amazon-gift-card)
 
 ***
 
@@ -113,3 +114,6 @@ The average time depends on **how much fee** you are paying for your transaction
 If your transaction have less than the recommended, your transaction could take several hours even days to be confirmed, and also in the "worst" case will be dropped from the mempool in which case your funds will be returned automatically to your wallet.
 
 Note: for incoming transactions you must contact to the sender to check the above points.
+
+### Amazon Gift Card
+If for some reason your Amazon Gift Card is not getting the code to redeem it, please contact to the bitpay help center: https://help.bitpay.com/requestHelp, select the BitPay payment/transaction and describe your issue providing the invoice id or transaction id for your Amazon Gift Card purchase.
