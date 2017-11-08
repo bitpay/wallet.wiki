@@ -13,7 +13,8 @@
 - [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
 - [Transaction not confirmed](#transaction-not-confirmed)
-- [Amazon Gift Card](#amazon-gift-card)
+- [Amazon Gift Card missing](#amazon-gift-card-missing)
+- [I lost my wallet or changed/damaged my phone](#i-lost-my-wallet-or-changedamage-my-phone)
 
 ***
 
@@ -117,3 +118,26 @@ Note: for incoming transactions you must contact to the sender to check the abov
 
 ### Amazon Gift Card
 If for some reason your Amazon Gift Card is not getting the code to redeem it, please contact to the bitpay help center: https://help.bitpay.com/requestHelp, select the BitPay payment/transaction and describe your issue providing the invoice id or transaction id for your Amazon Gift Card purchase.
+
+### I lost my wallet or change/damage my phone
+**If you still have a backup:**
+```
+Open the app and go to: Add Wallet > Import Wallet
+
+* If you have the recovery phrase (12 words): select _Wallet Recovery Phrase_ tab and write down your 12 words to restore your funds.
+
+* If you have the file or text backup: select _File/Text_ and upload/write your file/text backup to restore your funds.
+
+* If you have the QR code: select _Wallet Recovery Phrase_ tab and tap on the scan icon to scan your QR code and import your wallet to restore your funds.
+```
+**If you do not have any backups:**
+```
+Then unfortunately you have lost your bitcoin. For security, your private keys are not derived from or stored on BitPay servers but just in your device, so BitPay cannot recover funds for you.
+```
+**Note:**
+```
+* File format: from windows, linux, osx and chrome-app. Upload the file.
+* Text format: from mobile devices. Paste as plain-text the json format
+
+All File/Text formats have a password.
+```
