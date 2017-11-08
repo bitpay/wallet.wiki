@@ -126,7 +126,7 @@ Open the app and go to: Add Wallet > Import Wallet
 
 * If you have the recovery phrase (12 words): select _Wallet Recovery Phrase_ tab and write down your 12 words to restore your funds.
 
-* If you have the file or text backup: select _File/Text_ and upload/write your file/text backup to restore your funds.
+* If you have the file or text backup: select _File/Text_ tab and upload/write your file/text backup to restore your funds.
 
 * If you have the QR code: select _Wallet Recovery Phrase_ tab and tap on the scan icon to scan your QR code and import your wallet to restore your funds.
 ```
