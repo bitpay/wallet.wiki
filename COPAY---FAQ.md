@@ -13,7 +13,7 @@
 - [Different balance (2 wallet clients) on same wallet seed](#different-balance-2-wallet-clients-on-same-wallet-seed)
 - [I sent BCH coins into a BTC address. What can I do to recover my BCH coins?](#i-sent-bch-coins-into-a-btc-address-what-can-i-do-to-recover-my-bch-coins)
 - [Transaction not confirmed](#transaction-not-confirmed)
-- [Amazon Gift Card missing](#amazon-gift-card-missing)
+- [Amazon Gift Card missing](#amazon-gift-card)
 - [I lost my wallet or changed/damaged my phone](#i-lost-my-wallet-or-changedamage-my-phone)
 
 ***
