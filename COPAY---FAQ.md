@@ -117,7 +117,7 @@ If your transaction have less than the recommended, your transaction could take 
 Note: for incoming transactions you must contact to the sender to check the above points.
 
 ### Amazon Gift Card
-If for some reason your Amazon Gift Card is not getting the code to redeem it, please contact to the bitpay help center: https://help.bitpay.com/requestHelp, select the BitPay payment/transaction and describe your issue providing the invoice id or transaction id for your Amazon Gift Card purchase.
+If for some reason your Amazon Gift Card is not getting the code to redeem it, please contact to the bitpay help center: https://help.bitpay.com/requestHelp, select the BitPay payment/transaction and describe your issue providing the invoice id or transaction id for your Amazon Gift Card purchase. Also you can send an email to help@bitpay.com.
 
 ### I lost my wallet or change/damage my phone
 **If you still have a backup:**
