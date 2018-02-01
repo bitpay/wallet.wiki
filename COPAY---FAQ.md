@@ -84,7 +84,7 @@ This options protect your sensitive information requiring the password for each 
 
 ### I can't send bch
 
-Both Copay as the Recovery tool accepts BCH addresses starting with C or H, which is a new convention to prevent errors (https://support.bitpay.com/hc/en-us/articles/115004671663-BitPay-s-Adopted-Conventions-for-Bitcoin-Cash-Addresses-URIs-and-Payment-Requests)
+Starting in version v3.12, BitPay and Copay BCH wallets use the CashAddr format by default.
 
 If you need to send to "old" addresses, and you are SURE those are BCH addresses, you can "translate" them using the BCH Translator tool: https://bitpay.github.io/address-translator/
 
